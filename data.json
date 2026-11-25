@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-11-17T13:42:39.449Z",
+  "generated_at": "2026-11-25T14:44:57.300Z",
   "source": "astro-seek",
   "days": [
     {
-      "date": "2026-11-17",
-      "date_fa": "26 آبان 1405",
-      "weekday": "سه‌شنبه",
-      "sign": "Aquarius"
-    },
-    {
-      "date": "2026-11-18",
-      "date_fa": "27 آبان 1405",
+      "date": "2026-11-25",
+      "date_fa": "4 آذر 1405",
       "weekday": "چهارشنبه",
-      "sign": "Pisces"
+      "sign": "Gemini"
     },
     {
-      "date": "2026-11-19",
-      "date_fa": "28 آبان 1405",
+      "date": "2026-11-26",
+      "date_fa": "5 آذر 1405",
       "weekday": "پنجشنبه",
-      "sign": "Pisces"
+      "sign": "Gemini"
     },
     {
-      "date": "2026-11-20",
-      "date_fa": "29 آبان 1405",
+      "date": "2026-11-27",
+      "date_fa": "6 آذر 1405",
       "weekday": "جمعه",
-      "sign": "Aries"
+      "sign": "Cancer"
     },
     {
-      "date": "2026-11-21",
-      "date_fa": "30 آبان 1405",
+      "date": "2026-11-28",
+      "date_fa": "7 آذر 1405",
       "weekday": "شنبه",
-      "sign": "Aries"
+      "sign": "Cancer"
     },
     {
-      "date": "2026-11-22",
-      "date_fa": "1 آذر 1405",
+      "date": "2026-11-29",
+      "date_fa": "8 آذر 1405",
       "weekday": "یکشنبه",
-      "sign": "Aries"
+      "sign": "Leo"
     },
     {
-      "date": "2026-11-23",
-      "date_fa": "2 آذر 1405",
+      "date": "2026-11-30",
+      "date_fa": "9 آذر 1405",
       "weekday": "دوشنبه",
-      "sign": "Taurus"
+      "sign": "Leo"
     },
     {
-      "date": "2026-11-24",
-      "date_fa": "3 آذر 1405",
+      "date": "2026-12-01",
+      "date_fa": "10 آذر 1405",
       "weekday": "سه‌شنبه",
-      "sign": "Taurus"
+      "sign": "Virgo"
+    },
+    {
+      "date": "2026-12-02",
+      "date_fa": "11 آذر 1405",
+      "weekday": "چهارشنبه",
+      "sign": "Virgo"
     }
   ]
 }
