@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-11-25T14:44:57.300Z",
+  "generated_at": "2026-12-01T22:57:03.200Z",
   "source": "astro-seek",
   "days": [
-    {
-      "date": "2026-11-25",
-      "date_fa": "4 آذر 1405",
-      "weekday": "چهارشنبه",
-      "sign": "Gemini"
-    },
-    {
-      "date": "2026-11-26",
-      "date_fa": "5 آذر 1405",
-      "weekday": "پنجشنبه",
-      "sign": "Gemini"
-    },
-    {
-      "date": "2026-11-27",
-      "date_fa": "6 آذر 1405",
-      "weekday": "جمعه",
-      "sign": "Cancer"
-    },
-    {
-      "date": "2026-11-28",
-      "date_fa": "7 آذر 1405",
-      "weekday": "شنبه",
-      "sign": "Cancer"
-    },
-    {
-      "date": "2026-11-29",
-      "date_fa": "8 آذر 1405",
-      "weekday": "یکشنبه",
-      "sign": "Leo"
-    },
-    {
-      "date": "2026-11-30",
-      "date_fa": "9 آذر 1405",
-      "weekday": "دوشنبه",
-      "sign": "Leo"
-    },
-    {
-      "date": "2026-12-01",
-      "date_fa": "10 آذر 1405",
-      "weekday": "سه‌شنبه",
-      "sign": "Virgo"
-    },
     {
       "date": "2026-12-02",
       "date_fa": "11 آذر 1405",
       "weekday": "چهارشنبه",
       "sign": "Virgo"
+    },
+    {
+      "date": "2026-12-03",
+      "date_fa": "12 آذر 1405",
+      "weekday": "پنجشنبه",
+      "sign": "Libra"
+    },
+    {
+      "date": "2026-12-04",
+      "date_fa": "13 آذر 1405",
+      "weekday": "جمعه",
+      "sign": "Libra"
+    },
+    {
+      "date": "2026-12-05",
+      "date_fa": "14 آذر 1405",
+      "weekday": "شنبه",
+      "sign": "Scorpio"
+    },
+    {
+      "date": "2026-12-06",
+      "date_fa": "15 آذر 1405",
+      "weekday": "یکشنبه",
+      "sign": "Scorpio"
+    },
+    {
+      "date": "2026-12-07",
+      "date_fa": "16 آذر 1405",
+      "weekday": "دوشنبه",
+      "sign": "Scorpio"
+    },
+    {
+      "date": "2026-12-08",
+      "date_fa": "17 آذر 1405",
+      "weekday": "سه‌شنبه",
+      "sign": "Sagittarius"
+    },
+    {
+      "date": "2026-12-09",
+      "date_fa": "18 آذر 1405",
+      "weekday": "چهارشنبه",
+      "sign": "Sagittarius"
     }
   ]
 }
