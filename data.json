@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-17T11:09:39.945Z",
+  "generated_at": "2026-12-25T11:42:42.870Z",
   "source": "astro-seek",
   "days": [
     {
-      "date": "2026-12-17",
-      "date_fa": "26 آذر 1405",
-      "weekday": "پنجشنبه",
-      "sign": "Pisces"
-    },
-    {
-      "date": "2026-12-18",
-      "date_fa": "27 آذر 1405",
+      "date": "2026-12-25",
+      "date_fa": "4 دی 1405",
       "weekday": "جمعه",
-      "sign": "Aries"
-    },
-    {
-      "date": "2026-12-19",
-      "date_fa": "28 آذر 1405",
-      "weekday": "شنبه",
-      "sign": "Aries"
-    },
-    {
-      "date": "2026-12-20",
-      "date_fa": "29 آذر 1405",
-      "weekday": "یکشنبه",
-      "sign": "Taurus"
-    },
-    {
-      "date": "2026-12-21",
-      "date_fa": "30 آذر 1405",
-      "weekday": "دوشنبه",
-      "sign": "Taurus"
-    },
-    {
-      "date": "2026-12-22",
-      "date_fa": "1 دی 1405",
-      "weekday": "سه‌شنبه",
-      "sign": "Gemini"
-    },
-    {
-      "date": "2026-12-23",
-      "date_fa": "2 دی 1405",
-      "weekday": "چهارشنبه",
-      "sign": "Gemini"
-    },
-    {
-      "date": "2026-12-24",
-      "date_fa": "3 دی 1405",
-      "weekday": "پنجشنبه",
       "sign": "Cancer"
+    },
+    {
+      "date": "2026-12-26",
+      "date_fa": "5 دی 1405",
+      "weekday": "شنبه",
+      "sign": "Leo"
+    },
+    {
+      "date": "2026-12-27",
+      "date_fa": "6 دی 1405",
+      "weekday": "یکشنبه",
+      "sign": "Leo"
+    },
+    {
+      "date": "2026-12-28",
+      "date_fa": "7 دی 1405",
+      "weekday": "دوشنبه",
+      "sign": "Virgo"
+    },
+    {
+      "date": "2026-12-29",
+      "date_fa": "8 دی 1405",
+      "weekday": "سه‌شنبه",
+      "sign": "Virgo"
+    },
+    {
+      "date": "2026-12-30",
+      "date_fa": "9 دی 1405",
+      "weekday": "چهارشنبه",
+      "sign": "Libra"
+    },
+    {
+      "date": "2026-12-31",
+      "date_fa": "10 دی 1405",
+      "weekday": "پنجشنبه",
+      "sign": "Libra"
+    },
+    {
+      "date": "2027-01-01",
+      "date_fa": "11 دی 1405",
+      "weekday": "جمعه",
+      "sign": "Libra"
     }
   ]
 }
